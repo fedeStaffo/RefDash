@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#10b981"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f9"
+textColor = "#0f172a"
+font = "sans serif"
+
+[server]
+headless = true
+# CSRF/origin protection for Streamlit's own HTTP endpoints (file upload,
+# downloads) — Streamlit is the only publicly exposed process in production.
+enableCORS = true
+enableXsrfProtection = true
+enableWebsocketCompression = false
+# Matches the backend's default MAX_PDF_SIZE_MB, so the uploader shows the real limit.
+maxUploadSize = 5
